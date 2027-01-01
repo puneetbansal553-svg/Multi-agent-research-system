@@ -41,3 +41,7 @@ pydantic>=2.5.0
 
 # Optional (for advanced parsing / HTML cleanup)
 html5lib>=1.1
+
+# API deployment
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
